@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hilado — El hilo conductor de las políticas de Estado argentinas</title>
+  <meta name="description" content="Seguimos cada obra pública y política de Estado a través de los cambios de gobierno. Con datos, fuentes y evidencia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#top" class="nav-logo">
+        <svg class="nav-logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="8" cy="28" r="4" fill="currentColor" opacity="0.9"/>
+          <circle cx="18" cy="8" r="4" fill="currentColor"/>
+          <circle cx="28" cy="22" r="4" fill="currentColor" opacity="0.7"/>
+          <polyline points="8,28 18,8 28,22" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+        </svg>
+        <span class="nav-logo-text">hilado</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#que-hacemos">Qué hacemos</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#mision">Misión</a></li>
+        <li><a href="#financiamiento">Financiamiento</a></li>
+      </ul>
+      <a href="#proyectos" class="nav-cta">Explorar proyectos</a>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="top" class="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">Observatorio Cívico Independiente · Argentina</span>
+      <h1 class="hero-title">
+        El hilo conductor<br>
+        <em>de las políticas</em><br>
+        de Estado.
+      </h1>
+      <p class="hero-subtitle">
+        Seguimos cada obra pública y programa estatal a través de los cambios de gobierno.<br>
+        Con datos abiertos, fuentes citadas y metodología pública.
+      </p>
+      <div class="hero-actions">
+        <a href="#proyectos" class="btn-primary">Explorar proyectos <span class="btn-arrow">→</span></a>
+        <a href="#que-hacemos" class="btn-ghost">¿Cómo funciona?</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="hero-stat-num">12</span>
+          <span class="hero-stat-label">Proyectos relevados</span>
+        </div>
+        <div class="hero-stat-sep"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">4</span>
+          <span class="hero-stat-label">Gobiernos seguidos</span>
+        </div>
+        <div class="hero-stat-sep"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">100%</span>
+          <span class="hero-stat-label">Evidencia citada</span>
+        </div>
+        <div class="hero-stat-sep"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">0</span>
+          <span class="hero-stat-label">Financiamiento estatal</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Desplazá para explorar</span>
+      <svg width="16" height="24" viewBox="0 0 16 24"><path d="M8 0v20M2 14l6 6 6-6" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+    </div>
+  </section>
+
+  <!-- ===================== QUÉ HACEMOS ===================== -->
+  <section id="que-hacemos" class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">El problema</span>
+        <h2 class="section-title">La memoria política<br>se pierde entre gobiernos.</h2>
+        <p class="section-lead">
+          Cada nuevo gobierno reescribe la historia de lo que encontró. Las obras se inauguran dos veces, los fracasos se atribuyen al anterior, y el ciudadano no tiene forma de verificar nada. <strong>Hilado existe para cambiar eso.</strong>
+        </p>
+      </div>
+      <div class="principles-grid">
+        <div class="principle-card" data-index="0">
+          <div class="principle-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="16" stroke="currentColor" stroke-width="2"/><path d="M14 20l4 4 8-8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="principle-title">Verifica con evidencia</h3>
+          <p class="principle-text">Identificamos políticas de Estado usando criterios técnicos objetivos y públicos. Cada dato lleva su fuente. Nada está "off the record".</p>
+        </div>
+        <div class="principle-card" data-index="1">
+          <div class="principle-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="10" y="8" width="20" height="24" rx="3" stroke="currentColor" stroke-width="2"/><path d="M15 16h10M15 20h10M15 24h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M24 4v6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="4" r="2" fill="currentColor"/></svg>
+          </div>
+          <h3 class="principle-title">Independiente del Estado</h3>
+          <p class="principle-text">No dependemos del Presidente, de diputados, ni de senadores. Ningún funcionario nos dirige ni financia. Nuestra independencia es irrenunciable.</p>
+        </div>
+        <div class="principle-card" data-index="2">
+          <div class="principle-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="16" r="8" stroke="currentColor" stroke-width="2"/><path d="M20 16v-4M20 16l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8 32c0-6.627 5.373-10 12-10s12 3.373 12 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="principle-title">Cómo nos financiamos</h3>
+          <p class="principle-text">Donaciones ciudadanas, membresías, fundaciones internacionales y convenios con universidades. Nunca fondos estatales ni de partidos políticos.</p>
+        </div>
+        <div class="principle-card" data-index="3">
+          <div class="principle-icon">
+            <svg viewBox="0 0 40 40" fill="none"><polyline points="6,30 14,18 22,24 32,10" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="30" r="2.5" fill="currentColor"/><circle cx="14" cy="18" r="2.5" fill="currentColor"/><circle cx="22" cy="24" r="2.5" fill="currentColor"/><circle cx="32" cy="10" r="2.5" fill="currentColor"/></svg>
+          </div>
+          <h3 class="principle-title">Seguimiento público</h3>
+          <p class="principle-text">Seguimos cada política a través de los cambios de gobierno y publicamos lo que encontramos: avances, paralizaciones, desinversiones y promesas incumplidas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROYECTOS ===================== -->
+  <section id="proyectos" class="section section-cream">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Base de proyectos</span>
+        <h2 class="section-title">Políticas bajo la lupa</h2>
+        <p class="section-lead">Cada proyecto tiene su historial completo: hitos, inversiones, cambios de gobierno y fuentes verificables.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="filters-bar">
+        <div class="filters-row">
+          <div class="filter-group">
+            <label class="filter-label">Área</label>
+            <select class="filter-select" id="filter-area">
+              <option value="">Todas las áreas</option>
+              <option value="energia">Energía</option>
+              <option value="infraestructura">Infraestructura</option>
+              <option value="salud">Salud</option>
+              <option value="educacion">Educación</option>
+              <option value="transporte">Transporte</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label class="filter-label">Provincia</label>
+            <select class="filter-select" id="filter-provincia">
+              <option value="">Todas las provincias</option>
+              <option value="Nacional">Nacional</option>
+              <option value="Buenos Aires">Buenos Aires</option>
+              <option value="Córdoba">Córdoba</option>
+              <option value="Santa Cruz">Santa Cruz</option>
+              <option value="Jujuy">Jujuy</option>
+              <option value="Chaco">Chaco / NEA</option>
+              <option value="Neuquén">Neuquén</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label class="filter-label">Estado</label>
+            <select class="filter-select" id="filter-estado">
+              <option value="">Todos los estados</option>
+              <option value="en-curso">En curso</option>
+              <option value="finalizado">Finalizado</option>
+              <option value="paralizado">Paralizado</option>
+              <option value="desfinanciado">Desfinanciado</option>
+            </select>
+          </div>
+          <div class="filter-group filter-search-group">
+            <label class="filter-label">Buscar</label>
+            <div class="filter-search-wrap">
+              <svg class="filter-search-icon" viewBox="0 0 20 20" fill="none"><circle cx="8.5" cy="8.5" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M12.5 12.5L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <input type="text" class="filter-input" id="filter-search" placeholder="Buscar proyecto...">
+            </div>
+          </div>
+          <button class="btn-clear" id="btn-clear-filters">Limpiar filtros</button>
+        </div>
+        <div class="filters-count" id="filters-count">Mostrando <strong>12</strong> proyectos</div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projects-grid">
+        <!-- Rendered by app.js -->
+      </div>
+      <div class="projects-empty" id="projects-empty" style="display:none;">
+        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5" opacity=".3"/><path d="M16 24h16M24 16v16" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".3"/></svg>
+        <p>No se encontraron proyectos con los filtros seleccionados.</p>
+        <button class="btn-ghost-sm" onclick="document.getElementById('btn-clear-filters').click()">Limpiar filtros</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MISIÓN / VISIÓN / VALORES ===================== -->
+  <section id="mision" class="section section-dark">
+    <div class="container">
+      <div class="section-header section-header-light">
+        <span class="section-tag section-tag-light">Quiénes somos</span>
+        <h2 class="section-title section-title-light">Misión, visión<br>y valores</h2>
+      </div>
+      <div class="mvv-grid">
+        <div class="mvv-card">
+          <span class="mvv-label">Misión</span>
+          <p class="mvv-text">Visibilizar el historial objetivo y verificable de las políticas de Estado argentinas, garantizando que el progreso —o la parálisis— de cada obra o programa sobreviva a los cambios de gobierno y llegue a la ciudadanía con evidencia respaldada y metodología pública.</p>
+        </div>
+        <div class="mvv-card">
+          <span class="mvv-label">Visión</span>
+          <p class="mvv-text">Un país donde ningún ciudadano deba confiar ciegamente en la narrativa de un gobierno ni en la de su oposición: donde los hechos hablen con datos abiertos, fuentes citadas y criterios técnicos independientes del signo político de turno.</p>
+        </div>
+      </div>
+      <div class="values-grid">
+        <div class="value-item">
+          <span class="value-num">01</span>
+          <h4 class="value-title">Transparencia sin excepción</h4>
+          <p class="value-text">Todo dato que publicamos lleva su fuente. Nada está off the record. Si no podemos citar la evidencia, no la publicamos.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-num">02</span>
+          <h4 class="value-title">Rigor técnico</h4>
+          <p class="value-text">Usamos criterios metodológicos claros y públicos para evaluar qué es una política de Estado y cómo medir su avance físico y financiero.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-num">03</span>
+          <h4 class="value-title">Independencia irrenunciable</h4>
+          <p class="value-text">No recibimos financiamiento del Estado ni de partidos políticos. Nuestros vínculos son exclusivamente con la sociedad civil y la academia.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-num">04</span>
+          <h4 class="value-title">Continuidad institucional</h4>
+          <p class="value-text">Nuestro objeto de estudio no son los gobiernos, sino las políticas. Seguimos la obra, no el color político del que la inaugura o la paraliza.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-num">05</span>
+          <h4 class="value-title">Acceso universal</h4>
+          <p class="value-text">Todo el material que producimos es de acceso libre, permanente y descargable. El conocimiento cívico no puede tener muro de pago.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FINANCIAMIENTO ===================== -->
+  <section id="financiamiento" class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Independencia financiera</span>
+        <h2 class="section-title">Cómo nos financiamos</h2>
+        <p class="section-lead">Para decir la verdad sobre el Estado hay que no depender del Estado. Nuestro modelo de financiamiento garantiza esa independencia.</p>
+      </div>
+      <div class="finance-grid">
+        <div class="finance-card">
+          <div class="finance-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5"/><path d="M24 14v20M18 18l6-4 6 4M18 30l6 4 6-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="finance-title">Donaciones ciudadanas y membresías</h3>
+          <p class="finance-text">Cualquier ciudadano puede sostener Hilado con una membresía mensual o una donación puntual. Es el pilar más importante: quien más nos importa es quien más nos sostiene.</p>
+          <ul class="finance-list">
+            <li>Membresía ciudadana desde $500/mes</li>
+            <li>Membresía institucional para empresas y ONGs</li>
+            <li>Donaciones únicas en cualquier monto</li>
+          </ul>
+        </div>
+        <div class="finance-card finance-card-accent">
+          <div class="finance-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="16" width="32" height="22" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M8 24h32" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="30" r="2" fill="currentColor"/><path d="M22 29h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="finance-title">Fundaciones internacionales</h3>
+          <p class="finance-text">Recibimos financiamiento de fundaciones internacionales de democracia y transparencia, siempre bajo contratos que garantizan nuestra independencia editorial absoluta.</p>
+          <ul class="finance-list">
+            <li>Fundaciones de promoción democrática</li>
+            <li>Organizaciones de periodismo de datos</li>
+            <li>Fondos de transparencia gubernamental</li>
+          </ul>
+        </div>
+        <div class="finance-card">
+          <div class="finance-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 8l4 8 9 1.3-6.5 6.3 1.5 9L24 28l-8 4.6 1.5-9L11 17.3l9-1.3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M16 36l-4 6M32 36l4 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="finance-title">Universidades y centros académicos</h3>
+          <p class="finance-text">Convenios con universidades públicas y privadas para investigación colaborativa. Intercambiamos datos y metodología, nunca línea editorial.</p>
+          <ul class="finance-list">
+            <li>Proyectos de investigación conjunta</li>
+            <li>Intercambio de datos anonimizados</li>
+            <li>Publicaciones académicas co-firmadas</li>
+          </ul>
+        </div>
+      </div>
+      <div class="finance-note">
+        <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M10 9v5M10 7v1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <p><strong>Principio irrenunciable:</strong> No aceptamos financiamiento del Estado nacional, provincial ni municipal, ni de ningún partido político, coalición o candidato. Nuestra independencia financiera es la base de nuestra credibilidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="nav-logo footer-logo">
+            <svg class="nav-logo-icon" viewBox="0 0 36 36" fill="none">
+              <circle cx="8" cy="28" r="4" fill="currentColor" opacity="0.9"/>
+              <circle cx="18" cy="8" r="4" fill="currentColor"/>
+              <circle cx="28" cy="22" r="4" fill="currentColor" opacity="0.7"/>
+              <polyline points="8,28 18,8 28,22" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+            </svg>
+            <span class="nav-logo-text">hilado</span>
+          </a>
+          <p class="footer-tagline">El hilo conductor de las políticas de Estado argentinas.</p>
+          <p class="footer-note">Todos los datos son ilustrativos. Esta es una demo de producto.</p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Organización</h4>
+          <ul class="footer-links">
+            <li><a href="#que-hacemos">Qué hacemos</a></li>
+            <li><a href="#mision">Misión y valores</a></li>
+            <li><a href="#financiamiento">Financiamiento</a></li>
+            <li><a href="#">Equipo</a></li>
+            <li><a href="#">Metodología</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Proyectos</h4>
+          <ul class="footer-links">
+            <li><a href="#proyectos">Base de proyectos</a></li>
+            <li><a href="#">Energía</a></li>
+            <li><a href="#">Infraestructura</a></li>
+            <li><a href="#">Salud</a></li>
+            <li><a href="#">Transporte</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Contacto</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:info@hilado.org.ar">info@hilado.org.ar</a></li>
+            <li><a href="#">Twitter / X</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">Newsletter</a></li>
+            <li><a href="#">Prensa</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Hilado — Observatorio Cívico Independiente. Buenos Aires, Argentina.</p>
+        <p>Los datos presentados son ilustrativos para esta demo de producto.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== MODAL DETALLE ===================== -->
+  <div id="modal-overlay" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-box" id="modal-box">
+      <button class="modal-close" id="modal-close" aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+
+      <!-- Modal Header -->
+      <div class="modal-header" id="modal-header">
+        <div class="modal-header-meta" id="modal-header-meta"></div>
+        <h2 class="modal-title" id="modal-title"></h2>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="modal-body">
+        <div class="modal-main">
+
+          <!-- Description -->
+          <div class="modal-section">
+            <h3 class="modal-section-title">Descripción</h3>
+            <p class="modal-description" id="modal-description"></p>
+          </div>
+
+          <!-- Alcance -->
+          <div class="modal-section">
+            <h3 class="modal-section-title">Alcance y horizonte temporal</h3>
+            <p class="modal-alcance" id="modal-alcance"></p>
+          </div>
+
+          <!-- Map placeholder -->
+          <div class="modal-section">
+            <h3 class="modal-section-title">Ubicación geográfica</h3>
+            <div class="modal-map" id="modal-map">
+              <div class="modal-map-inner">
+                <svg viewBox="0 0 80 60" fill="none" class="modal-map-bg"><path d="M0 0h80v60H0z" fill="#e8e3da"/><path d="M20 10 Q30 5 40 12 Q50 8 60 15 Q70 20 65 35 Q60 50 45 48 Q30 52 20 42 Q10 32 20 10Z" fill="#d4cfc6" opacity=".6"/></svg>
+                <div class="modal-map-pin">
+                  <svg viewBox="0 0 24 32" fill="none"><path d="M12 0C5.4 0 0 5.4 0 12c0 9 12 20 12 20s12-11 12-20C24 5.4 18.6 0 12 0z" fill="currentColor"/><circle cx="12" cy="12" r="5" fill="white"/></svg>
+                </div>
+                <span class="modal-map-label" id="modal-map-label"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline -->
+          <div class="modal-section">
+            <h3 class="modal-section-title">Línea de tiempo</h3>
+            <div class="timeline" id="modal-timeline"></div>
+          </div>
+
+          <!-- Comparable -->
+          <div class="modal-section">
+            <h3 class="modal-section-title">Caso comparable internacional</h3>
+            <div class="comparable-card" id="modal-comparable"></div>
+          </div>
+
+          <!-- Sources -->
+          <div class="modal-section">
+            <h3 class="modal-section-title">Fuentes y evidencia</h3>
+            <ul class="sources-list" id="modal-sources"></ul>
+          </div>
+
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="modal-sidebar">
+
+          <!-- Quick stats -->
+          <div class="modal-widget">
+            <h4 class="modal-widget-title">Datos clave</h4>
+            <div class="modal-stats" id="modal-stats"></div>
+          </div>
+
+          <!-- Progress -->
+          <div class="modal-widget">
+            <h4 class="modal-widget-title">Avance físico</h4>
+            <div class="modal-progress-wrap" id="modal-progress-wrap"></div>
+          </div>
+
+          <!-- Chart -->
+          <div class="modal-widget">
+            <h4 class="modal-widget-title">Inversión presupuestada vs. ejecutada</h4>
+            <div class="modal-chart-wrap">
+              <canvas id="investment-chart"></canvas>
+            </div>
+            <p class="modal-chart-note" id="modal-chart-note"></p>
+          </div>
+
+          <!-- Images placeholder -->
+          <div class="modal-widget">
+            <h4 class="modal-widget-title">Imágenes de la obra</h4>
+            <div class="modal-images" id="modal-images">
+              <div class="modal-img-placeholder">
+                <svg viewBox="0 0 48 36" fill="none"><rect x="2" y="2" width="44" height="32" rx="3" stroke="currentColor" stroke-width="1.5" opacity=".4"/><circle cx="16" cy="14" r="4" stroke="currentColor" stroke-width="1.5" opacity=".4"/><path d="M2 28l12-8 8 6 8-4 16 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity=".4"/></svg>
+                <span>Foto ilustrativa</span>
+              </div>
+              <div class="modal-img-placeholder">
+                <svg viewBox="0 0 48 36" fill="none"><rect x="2" y="2" width="44" height="32" rx="3" stroke="currentColor" stroke-width="1.5" opacity=".4"/><circle cx="16" cy="14" r="4" stroke="currentColor" stroke-width="1.5" opacity=".4"/><path d="M2 28l12-8 8 6 8-4 16 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity=".4"/></svg>
+                <span>Foto ilustrativa</span>
+              </div>
+            </div>
+          </div>
+
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
